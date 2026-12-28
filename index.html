@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freehand Circle — Loop Precision Game</title>
+  <meta name="description" content="Draw one smooth freehand loop around the center mark and get scored on circularity, closure, and steadiness.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%230f172a'/%3E%3Ccircle cx='18' cy='18' r='11' fill='none' stroke='%2338bdf8' stroke-width='2.6'/%3E%3Ccircle cx='18' cy='18' r='2.5' fill='%23fbbf24'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="badge-icon" aria-hidden="true">&#9675;</span><div><h1>Freehand Circle</h1><p class="subtitle">Loop Precision Test</p></div></div>
+    <div class="hud-pills" aria-live="polite">
+      <span class="pill accent">Best <strong id="st-best">-</strong></span>
+      <span class="pill">Streak <strong id="st-streak">0</strong></span>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="toolbar">
+      <button type="button" class="btn primary" id="btn-clear">Clear Canvas</button>
+    </section>
+    <section class="stage-card">
+      <canvas id="stage" width="460" height="460" role="application" aria-label="Drawing canvas. Trace a single closed circle around the amber center dot."></canvas>
+      <p id="status" class="status" role="status" aria-live="polite">Draw one continuous circle around the center dot — aim for 90%+!</p>
+      <div id="result-box" class="result-box hidden" aria-live="polite"></div>
+    </section>
+    <section class="stats-bar">
+      <div class="stat"><span class="k">Played</span><strong id="st-played">0</strong></div>
+      <div class="stat"><span class="k">Avg</span><strong id="st-avg">-</strong></div>
+      <button type="button" class="btn" id="btn-share">Share</button>
+    </section>
+  </main>
+  <footer class="foot">Offline radial-deviation geometry test &middot; zero dependencies.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
