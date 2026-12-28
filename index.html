@@ -18,6 +18,16 @@
     </div>
   </header>
   <main class="wrap">
+    <section class="ratio-bar" role="group" aria-label="Difficulty level">
+      <button type="button" class="diff-btn active" data-diff="normal" aria-pressed="true">Normal</button>
+      <button type="button" class="diff-btn" data-diff="hard" aria-pressed="false">Hard</button>
+      <button type="button" class="diff-btn" data-diff="extreme" aria-pressed="false">Extreme</button>
+    </section>
+    <section class="ratio-bar" role="group" aria-label="Target loop shape">
+      <button type="button" class="ratio-btn active" data-shape="circle" aria-pressed="true">Circle</button>
+      <button type="button" class="ratio-btn" data-shape="oval" aria-pressed="false">Oval</button>
+      <button type="button" class="ratio-btn" data-shape="square" aria-pressed="false">Square</button>
+    </section>
     <section class="toolbar">
       <button type="button" class="btn primary" id="btn-clear">Clear Canvas</button>
     </section>
